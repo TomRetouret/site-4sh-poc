@@ -13,11 +13,11 @@
   "private": true,
   "devDependencies": {
     "@11ty/eleventy": "3.1.6",
-    "@11ty/eleventy-img": "6.0.4",
-    "@storybook/addon-docs": "10.6.2",
-    "@storybook/html-vite": "10.6.2",
+    "@11ty/eleventy-img": "7.1.1",
+    "@storybook/addon-docs": "11.0.2",
+    "@storybook/html-vite": "11.0.2",
     "nunjucks": "3.2.4",
-    "storybook": "10.6.2",
+    "storybook": "11.0.2",
     "vite": "8.3.4"
   }
 }
